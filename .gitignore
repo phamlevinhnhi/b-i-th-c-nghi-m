@@ -1,0 +1,7 @@
+@"
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.txt
+"@ | Set-Content -Path .\.gitignore -Encoding utf8
